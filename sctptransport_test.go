@@ -182,6 +182,7 @@ func TestSCTPTransportStartContextCancelAfterConnected(t *testing.T) {
 	n, err := receiver.Read(buf)
 	require.NoError(t, err)
 	assert.Equal(t, message, buf[:n])
+	require.NoError(t, receiver.SetReadDeadline(time.Time{}))
 	assert.Equal(t, SCTPTransportStateConnected, stackA.sctp.State())
 }
 
@@ -500,6 +501,8 @@ func TestSCTPTransportOutOfBandNegotiatedDataChannelDetach(t *testing.T) { //nol
 				n, err1 := dc1.dataChannel.Read(buf)
 				assert.NoError(t, err1)
 				assert.Equal(t, "hello", string(buf[:n]), "invalid read")
+				// The deadline's goroutine otherwise outlives this test.
+				assert.NoError(t, dc1.dataChannel.SetReadDeadline(time.Time{}))
 			}()
 			go func() {
 				defer wg.Done()
