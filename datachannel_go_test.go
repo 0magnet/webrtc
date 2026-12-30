@@ -18,7 +18,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/pion/datachannel"
+	"github.com/0magnet/webrtc/v4/pkg/datachannel"
 	"github.com/pion/logging"
 	"github.com/pion/transport/v5/test"
 	"github.com/stretchr/testify/assert"

@@ -1,5 +1,7 @@
 github.com/0magnet/dtls/v3 v3.1.17 h1:4Nt8TtnO1FCY1/m8Jk1lwTsDUUtlpXGflgpld4jG+KY=
 github.com/0magnet/dtls/v3 v3.1.17/go.mod h1:4+o81WGOMZF/3pUtI9ICKb3Ns1VBtREBJdtzkt8a8F0=
+github.com/0magnet/sctp v1.12.5-0.20261230155828-5b769b08253b h1:d7i19oCkR5bbuDrF+gsAF1zb+MIci5RgM/xgQbqWX6E=
+github.com/0magnet/sctp v1.12.5-0.20261230155828-5b769b08253b/go.mod h1:GSiARVEzm8NPSjmWl8UIbvLzkUjtwkC7qDV0WI1b4iE=
 github.com/davecgh/go-spew v1.1.0/go.mod h1:J7Y8YcW2NihsgmVo/mv3lAwl/skON4iLHjSsI+c5H38=
 github.com/davecgh/go-spew v1.1.1/go.mod h1:J7Y8YcW2NihsgmVo/mv3lAwl/skON4iLHjSsI+c5H38=
 github.com/fsnotify/fsnotify v1.4.7/go.mod h1:jwhsz4b93w/PPRr/qN1Yymfu8t87LnFCMoQvtojpjFo=
@@ -34,8 +36,6 @@ github.com/onsi/gomega v1.7.1/go.mod h1:XdKZgCCFLUoM/7CFJVPcG8C1xQ1AJ0vpAezJrB7J
 github.com/onsi/gomega v1.10.1/go.mod h1:iN09h71vgCQne3DLsj+A5owkum+a2tYe+TOCB1ybHNo=
 github.com/onsi/gomega v1.17.0 h1:9Luw4uT5HTjHTN8+aNcSThgH1vdXnmdJ8xIfZ4wyTRE=
 github.com/onsi/gomega v1.17.0/go.mod h1:HnhC7FXeEQY45zxNK3PPoIUhzk/80Xly9PcubAlGdZY=
-github.com/pion/datachannel v1.6.4 h1:yFynqnFQ2Z+R01+kJmcU6SAMemRst972ZjKJVtb8/4Y=
-github.com/pion/datachannel v1.6.4/go.mod h1:AyOmAGX4Y8UHfhGTXwL5bwpIfCD2GPxfm2+h00WJ7nQ=
 github.com/pion/dtls/v3 v3.1.14 h1:GYLEMc4IKGL29lWRJux6zUf0XwwPxlsZ7RUlGk8DLsI=
 github.com/pion/dtls/v3 v3.1.14/go.mod h1:iKFQNYrjsN2TiA2YKKMqB9MOZaFpjFULBI/A4sW0eyc=
 github.com/pion/ice/v4 v4.4.11 h1:9OV5dQYnUEgTg44M+umIN3S40IeaGQXGDMXghCMYO3k=
@@ -52,8 +52,6 @@ github.com/pion/rtcp v1.2.21 h1:E+h47KOxpAjIt4x3v2vULufFvR/dGMULl2jTEBlmIGU=
 github.com/pion/rtcp v1.2.21/go.mod h1:vX7Es6skWYm4oVvOSC5+4WHLYUTZHcbGNmk5wjzMGH4=
 github.com/pion/rtp v1.10.6 h1:1qs356bmniSc89gTF1KFdI0kej7qTdIUSnHOXu3P2EY=
 github.com/pion/rtp v1.10.6/go.mod h1:qvV617FVkp5DBUfoHGxP8uOnTI4UaNDJK0z7Sildylk=
-github.com/pion/sctp v1.12.4 h1:nW47PYvKNtH0/V5O0aDlYtaRjpmuj2MCnsugyLIKRqA=
-github.com/pion/sctp v1.12.4/go.mod h1:USNbjo8L0I/fROHP6ZHUchrXVcdK0/nz7jH02I0vT2s=
 github.com/pion/sdp/v3 v3.0.20 h1:TS6DViqcmp+49f0+mjw9anbr9xY3vJtsZewxAvlMCRQ=
 github.com/pion/sdp/v3 v3.0.20/go.mod h1:slIMXDK5OKj0nhISwjfeN18AzTBCt2LYZq9uPw0cU5Q=
 github.com/pion/srtp/v3 v3.1.3 h1:O3sfbfWfq/OyEaXRbX02Z0SNQRijS9nDdc/DEb8jxlU=

@@ -16,7 +16,7 @@ import (
 	"time"
 
 	"github.com/0magnet/dtls/v3"
-	"github.com/pion/sctp"
+	"github.com/0magnet/sctp"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 )
@@ -272,6 +272,13 @@ func TestSCTPTransport_sctpClientOptions_IncludesOptionalOptions(t *testing.T) {
 			wantExtra: 1,
 		},
 		{
+			name: "LossTolerance",
+			configure: func(se *SettingEngine) {
+				se.sctp.lossTolerance = true
+			},
+			wantExtra: 1,
+		},
+		{
 			name: "AllOptional",
 			configure: func(se *SettingEngine) {
 				se.sctp.maxReceiveBufferSize = 1024
@@ -283,8 +290,9 @@ func TestSCTPTransport_sctpClientOptions_IncludesOptionalOptions(t *testing.T) {
 				se.sctp.minCwnd = 11
 				se.sctp.fastRtxWnd = 22
 				se.sctp.cwndCAStep = 33
+				se.sctp.lossTolerance = true
 			},
-			wantExtra: 8,
+			wantExtra: 9,
 		},
 	}
 

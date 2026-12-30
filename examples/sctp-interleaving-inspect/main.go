@@ -28,10 +28,10 @@ import (
 
 	"github.com/0magnet/dtls/v3"
 	"github.com/0magnet/dtls/v3/pkg/crypto/selfsign"
-	"github.com/pion/datachannel"
+	"github.com/0magnet/sctp"
+	"github.com/0magnet/webrtc/v4/pkg/datachannel"
 	"github.com/pion/ice/v4"
 	"github.com/pion/logging"
-	"github.com/pion/sctp"
 	"github.com/pion/sdp/v3"
 )
 
@@ -853,7 +853,7 @@ func serveStatus(responseWriter http.ResponseWriter, _ *http.Request) {
 	status := map[string]string{"sctp": "(unknown)"}
 	if info, ok := debug.ReadBuildInfo(); ok {
 		for _, dep := range info.Deps {
-			if dep.Path == "github.com/pion/sctp" {
+			if dep.Path == "github.com/0magnet/sctp" {
 				status["sctp"] = dep.Version
 				if dep.Replace != nil {
 					status["sctp"] = dep.Replace.Path + " " + dep.Replace.Version
